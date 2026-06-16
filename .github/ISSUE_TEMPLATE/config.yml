@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security vulnerability
+    url: https://github.com/austinbv/hermes-plaid/security/policy
+    about: Do not open public issues for vulnerabilities or sensitive financial data exposure.
+  - name: Private fork or deployment support
+    url: https://github.com/austinbv/hermes-plaid/fork
+    about: External support and feature requests are not accepted; fork the project for your own use.

@@ -1,0 +1,29 @@
+mcp_servers:
+  plaid:
+    command: "uv"
+    args:
+      - "--directory"
+      - "<repo-dir>"
+      - "run"
+      - "hermes-plaid-mcp"
+    env:
+      HERMES_PLAID_ENV_FILE: "<repo-dir>/.env"
+    connect_timeout: 30
+    timeout: 120
+    supports_parallel_tool_calls: false
+    tools:
+      include:
+        - status
+        - list_items
+        - refresh_accounts
+        - list_accounts
+        - sync_transactions
+        - search_transactions
+        - spending_summary
+        - refresh_liabilities
+        - list_liabilities
+        - refresh_investment_holdings
+        - list_investment_holdings
+        - list_investment_transactions
+      prompts: false
+      resources: false

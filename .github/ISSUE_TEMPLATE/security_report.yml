@@ -1,0 +1,22 @@
+name: Security report
+description: Do not file public security reports here.
+title: "[Security]: Do not submit publicly"
+labels: ["security"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Do not submit vulnerabilities, leaked secrets, raw Plaid tokens, account data,
+        transaction exports, or unredacted logs through public GitHub issues.
+
+        Use the repository security policy instead:
+        https://github.com/austinbv/hermes-plaid/security/policy
+
+        This template exists only to steer reports away from public issue disclosure.
+  - type: checkboxes
+    id: acknowledgement
+    attributes:
+      label: Acknowledgement
+      options:
+        - label: I understand that security reports should not be submitted as public issues.
+          required: true

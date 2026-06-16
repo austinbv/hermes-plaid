@@ -1,0 +1,53 @@
+name: Bug report
+description: Report a reproducible defect in the published source.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This project is public for inspection and forking, but external contributions,
+        feature requests, and general support requests are not accepted.
+
+        Do not include Plaid credentials, access tokens, account numbers, transaction
+        exports, SQLite databases, logs with financial data, or other sensitive data.
+        Report vulnerabilities through the security policy instead of this public form.
+  - type: checkboxes
+    id: scope
+    attributes:
+      label: Scope
+      options:
+        - label: This is not a feature request, support request, or deployment question.
+          required: true
+        - label: This report does not include secrets, raw Plaid tokens, or financial data.
+          required: true
+        - label: This is not a vulnerability report.
+          required: true
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      description: Describe the defect without including sensitive financial data.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Reproduction steps
+      description: Include minimal commands, redacted config, and expected versus actual behavior.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version or commit
+      description: Package version, git commit, or fork commit where the issue was observed.
+    validations:
+      required: false
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: OS, Python version, uv version, and Plaid environment, if relevant.
+    validations:
+      required: false
