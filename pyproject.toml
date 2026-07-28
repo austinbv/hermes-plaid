@@ -38,7 +38,7 @@ hermes-plaid-mcp = "hermes_plaid.mcp_server:main"
 [dependency-groups]
 dev = [
   "pytest>=8.0.0",
-  "ruff>=0.15.17",
+  "ruff>=0.16.0",
 ]
 
 [build-system]
